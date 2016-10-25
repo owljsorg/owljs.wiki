@@ -1,4 +1,4 @@
-The first thing I wan't to change - the name of the project. If you have any ideas please write me.
+The first thing I want to change - the name of the project. If you have any ideas please write me.
 
 The upcoming changes in the project:
 
